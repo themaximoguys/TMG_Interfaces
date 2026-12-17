@@ -23,8 +23,10 @@ Thank you for your interest in contributing to the Maximo API Discovery project.
 ### Setup
 
 ```bash
-git clone https://github.com/your-org/maximo-interfaces.git
-cd maximo-interfaces/api-discovery
+git clone https://github.com/themaximoguys/TMG_Interfaces.git
+cd TMG_Interfaces
+tools/bootstrap.sh   # every collection is valid JSON + Newman check (offline)
+cd api-discovery
 ```
 
 ## Adding a New Module
